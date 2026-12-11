@@ -1,0 +1,40 @@
+{
+  "selected": [
+    "BounceRates",
+    "ExitRates",
+    "Month",
+    "TrafficType",
+    "VisitorType",
+    "HasPageValue",
+    "log_Administrative",
+    "log_Administrative_Duration",
+    "log_Informational_Duration",
+    "log_ProductRelated",
+    "log_PageValues",
+    "log_TotalDuration"
+  ],
+  "all": [
+    "BounceRates",
+    "ExitRates",
+    "SpecialDay",
+    "Month",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend",
+    "ProductPageShare",
+    "HasPageValue",
+    "SpecialDayPeriod",
+    "log_Administrative",
+    "log_Administrative_Duration",
+    "log_Informational",
+    "log_Informational_Duration",
+    "log_ProductRelated",
+    "log_ProductRelated_Duration",
+    "log_PageValues",
+    "log_TotalPages",
+    "log_TotalDuration",
+    "log_AvgDurationPerPage"
+  ],
+  "lasso_C_1se": 0.06812920690579612
+}

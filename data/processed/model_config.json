@@ -1,0 +1,84 @@
+{
+  "selected": [
+    "BounceRates",
+    "ExitRates",
+    "Month",
+    "TrafficType",
+    "VisitorType",
+    "HasPageValue",
+    "log_Administrative",
+    "log_Administrative_Duration",
+    "log_Informational_Duration",
+    "log_ProductRelated",
+    "log_PageValues",
+    "log_TotalDuration"
+  ],
+  "pca_k": 8,
+  "pls_k": 2,
+  "params": {
+    "firth|none": {},
+    "ridge|none": {
+      "C": 0.31622776601683794,
+      "l1_ratio": null
+    },
+    "lasso|none": {
+      "C": 0.31622776601683794,
+      "l1_ratio": null
+    },
+    "elasticnet|none": {
+      "C": 0.31622776601683794,
+      "l1_ratio": 0.2
+    },
+    "firth|cost": {},
+    "ridge|cost": {
+      "C": 0.1,
+      "l1_ratio": null
+    },
+    "lasso|cost": {
+      "C": 0.1,
+      "l1_ratio": null
+    },
+    "elasticnet|cost": {
+      "C": 0.1,
+      "l1_ratio": 0.5
+    },
+    "firth|smote": {},
+    "ridge|smote": {
+      "C": 0.0031622776601683794,
+      "l1_ratio": null
+    },
+    "lasso|smote": {
+      "C": 0.03162277660168379,
+      "l1_ratio": null
+    },
+    "elasticnet|smote": {
+      "C": 0.0031622776601683794,
+      "l1_ratio": 0.2
+    },
+    "firth|rose": {},
+    "ridge|rose": {
+      "C": 0.1,
+      "l1_ratio": null
+    },
+    "lasso|rose": {
+      "C": 0.1,
+      "l1_ratio": null
+    },
+    "elasticnet|rose": {
+      "C": 0.1,
+      "l1_ratio": 0.5
+    },
+    "ridge|none|selected": {
+      "C": 0.31622776601683794,
+      "l1_ratio": null
+    },
+    "lasso|none|selected": {
+      "C": 0.31622776601683794,
+      "l1_ratio": null
+    },
+    "elasticnet|none|selected": {
+      "C": 0.31622776601683794,
+      "l1_ratio": 0.2
+    }
+  }
+}
